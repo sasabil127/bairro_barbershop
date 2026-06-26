@@ -1,0 +1,268 @@
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:#f5f5f5;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    background:#111;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-img{
+    width:180px;
+    height:auto;
+}
+
+.logo span{
+    color:#ffffff;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    align-items:center;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin-left:35px;
+    font-size:18px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:#f0b90b;
+}
+
+/* ================= CONTENT ================= */
+
+.container{
+    width:90%;
+    margin:35px auto;
+}
+
+.card{
+    background:#fff;
+    border-radius:18px;
+    padding:30px;
+    margin-bottom:30px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card img{
+    width:100%;
+    border-radius:15px;
+}
+
+h1{
+    font-size:55px;
+    color:#111;
+}
+
+h2{
+    color:#222;
+    margin-bottom:15px;
+}
+
+p{
+    font-size:20px;
+    line-height:35px;
+}
+
+/* ================= BUTTON ================= */
+
+.btn{
+    background:#111;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#f0b90b;
+    color:#111;
+}
+
+/* ================= FORM ================= */
+
+input[type=text],
+input[type=email],
+input[type=password],
+input[type=date],
+input[type=time],
+select{
+    width:100%;
+    padding:12px;
+    margin:8px 0 18px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    box-sizing:border-box;
+}
+
+input[type=radio]{
+    margin-right:8px;
+}
+
+/* ================= TABLE ================= */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th{
+    background:#111;
+    color:white;
+    padding:15px;
+}
+
+td{
+    padding:15px;
+}
+
+th,
+td{
+    border:1px solid #ddd;
+}
+
+tr:nth-child(even){
+    background:#f8f8f8;
+}
+
+tr:hover{
+    background:#f1f1f1;
+}
+
+/* ================= LAYANAN ================= */
+
+.layanan-item{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.layanan-item span{
+    font-size:17px;
+}
+
+/* ================= DASHBOARD ADMIN ================= */
+
+.dashboard{
+    width:90%;
+    margin:40px auto;
+}
+
+.menu-admin{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.box{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.box:hover{
+    transform:translateY(-5px);
+}
+
+.box h2{
+    margin-bottom:10px;
+}
+
+.box p{
+    font-size:17px;
+    color:#555;
+}
+
+.box a{
+    display:inline-block;
+    margin-top:20px;
+    background:#111;
+    color:white;
+    padding:10px 20px;
+    border-radius:8px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.box a:hover{
+    background:#f0b90b;
+    color:#111;
+}
+
+.dashboard-card{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-top:30px;
+}
+
+/* Dashboard Admin */
+
+.dashboard-menu{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    margin-top:40px;
+}
+
+.menu-card{
+    text-decoration:none;
+    color:#222;
+    background:#fff;
+    border:2px solid #ddd;
+    border-radius:18px;
+    padding:35px 25px;
+    text-align:center;
+    transition:.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.menu-card:hover{
+    border-color:#f0b90b;
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,.18);
+}
+
+.menu-card .icon{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.menu-card h3{
+    margin:10px 0;
+    font-size:24px;
+}
+
+.menu-card p{
+    color:#666;
+    line-height:24px;
+    font-size:15px;
+}
